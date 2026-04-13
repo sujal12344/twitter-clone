@@ -1,0 +1,8 @@
+{
+  "yaml.schemas": {
+    "file:///c%3A/Users/sujal/.vscode/extensions/xraph.game-framework-yaml-0.0.1/schemas/game-config.schema.json": [
+      "*.game.yml",
+      ".game.yml"
+    ]
+  }
+}
